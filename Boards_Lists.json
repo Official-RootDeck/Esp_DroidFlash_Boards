@@ -1,0 +1,572 @@
+[
+  {
+    "BoardName": "ESP-EYE",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/huge_app.csv"
+  },
+  {
+    "BoardName": "ESP-WROVER-KIT",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP-WROVER-KIT-V4.1",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-Azure-IoT-Kit",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitC",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitC-32E",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitC-32UE",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitC-V4",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitC-VE",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitC-VIE",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitM-1",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitS (ESP32-WROOM-32 module)",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-DevKitS-R (ESP32-WROVER-E module)",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-Ethernet-Kit",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-Korvo",
+    "Chip": "ESP32",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-Korvo-DU1906",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-LCDKit",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-LyraT",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-LyraT-Mini",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-LyraTD-DSPG",
+    "Chip": "ESP32",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-LyraTD-MSC",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-LyraTD-SYNA",
+    "Chip": "ESP32",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-MeshKit-Light",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-MeshKit-Sense",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-PICO-DevKitM-2",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-PICO-KIT",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-PICO-KIT-1",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-PICO-V3-ZERO-DevKit",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-Sense-Kit",
+    "Chip": "ESP32",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-Vaquita-DSPG",
+    "Chip": "ESP32",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-Vaquita-DSPG",
+    "Chip": "ESP32",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP8684-DevKitC-02",
+    "Chip": "ESP32-C2 (ESP8684)",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP8684-DevKitM-1",
+    "Chip": "ESP32-C2 (ESP8684)",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-AWS-ExpressLink-DevKit",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-DevKit-RUST-1",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-DevKitC-02",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-DevKitC-02U",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-DevKitM-1",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-DevKitM-1-N4X",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-DevKitM-1U",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-LCDKit",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C3-Lyra",
+    "Chip": "ESP32-C3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C5-DevKitC-1",
+    "Chip": "ESP32-C5",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-C6-DevKitC-1",
+    "Chip": "ESP32-C6",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-C6-DevKitM-1",
+    "Chip": "ESP32-C6",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-C6-LCD-EV-Board",
+    "Chip": "ESP32-C6",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-C61-DevKitC-1",
+    "Chip": "ESP32-C61",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP Thread Border Router/Zigbee Gateway Board (ESP32-H2)",
+    "Chip": "ESP32-H2",
+    "FlashSizeMB": 2,
+    "fileLink": "https://raw.githubusercontent.com/espressif/esp-idf/master/components/partition_table/partitions_singleapp.csv"
+  },
+  {
+    "BoardName": "ESP32-H2-DevKitM-1",
+    "Chip": "ESP32-H2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-H21-DevKitM-1",
+    "Chip": "ESP32-H21",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-H4-DevKitC-1",
+    "Chip": "ESP32-H4",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-P4-EYE",
+    "Chip": "ESP32-P4",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-P4-Function-EV-Board",
+    "Chip": "ESP32-P4",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1-N8R2",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1R",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1RU",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1U",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1U",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitC-1U-N8R2",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitM-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitM-1-N4R2",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitM-1R",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitM-1RU",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitM-1U",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-DevKitM-1U-N4R2",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-HMI-DevKit-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-Kaluga-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-Saola-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-Saola-1R",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S2-Touch-DevKit-1",
+    "Chip": "ESP32-S2",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP Thread Border Router/Zigbee Gateway Board (ESP32-S3)",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP-VoCat",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-BOX",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-BOX-3",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-BOX-3B",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-BOX-Lite",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitC-1",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitC-1",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitC-1",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 32,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_32MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitC-1U",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitC-1U",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitM-1",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-DevKitM-1U",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-EYE",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-Korvo-1",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-Korvo-2",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-Korvo-2-LCD",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-Korvo-2L",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-LCD-EV-Board",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-LCD-EV-Board-2",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-USB-Bridge",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 4,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default.csv"
+  },
+  {
+    "BoardName": "ESP32-S3-USB-OTG",
+    "Chip": "ESP32-S3",
+    "FlashSizeMB": 8,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_8MB.csv"
+  },
+  {
+    "BoardName": "ESP-Mosaico",
+    "Chip": "ESP32-S31",
+    "FlashSizeMB": 16,
+    "fileLink": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/partitions/default_16MB.csv"
+  }
+]
