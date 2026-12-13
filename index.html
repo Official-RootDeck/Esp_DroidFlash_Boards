@@ -19,7 +19,6 @@
       --text-muted: #6C869E;
       --success: #2ED47A;
       --warning: #F5B041;
-      --danger: #FF6B6B;
     }
 
     * {
@@ -259,42 +258,82 @@
 
     .status-banner {
       margin-top: 14px;
-      padding: 12px 14px;
-      border-radius: 10px;
+      padding: 16px;
+      border-radius: 12px;
       font-size: 13.5px;
       background: var(--bg-elevated);
       border: 1px solid var(--border);
       color: var(--text-secondary);
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
+      text-align: center;
+      gap: 12px;
+      transition: all 0.2s ease;
     }
 
     .status-banner.ready {
-      background: rgba(46, 212, 122, 0.12);
-      border-color: rgba(46, 212, 122, 0.45);
+      background: rgba(46, 212, 122, 0.09);
+      border-color: rgba(46, 212, 122, 0.5);
       color: #9FF3C4;
     }
 
-    .status-banner.error {
-      background: rgba(255, 107, 107, 0.12);
-      border-color: rgba(255, 107, 107, 0.45);
-      color: #FFB3B3;
+    .success-icon {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(46, 212, 122, 0.15);
+      border: 1px solid rgba(46, 212, 122, 0.5);
+      color: var(--success);
+      font-size: 23px;
+      font-weight: 700;
+      align-items: center;
+      justify-content: center;
     }
 
-    .btn-return {
+    .status-banner.ready .success-icon {
+      display: flex;
+    }
+
+    .status-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .status-description {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .btn-close {
       display: none;
+      width: 100%;
+      max-width: 260px;
       background: var(--accent);
       color: #04131C;
       font-weight: 700;
-      font-size: 13.5px;
+      font-size: 14px;
       border: none;
-      border-radius: 8px;
-      padding: 9px 14px;
-      text-decoration: none;
+      border-radius: 9px;
+      padding: 12px 18px;
       cursor: pointer;
+      transition: opacity 0.15s ease,
+        transform 0.15s ease;
+    }
+
+    .btn-close:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .btn-close:active {
+      transform: scale(0.98);
+    }
+
+    .status-banner.ready .btn-close {
+      display: block;
     }
 
     footer {
@@ -350,7 +389,6 @@
       </p>
 
       <div class="summary-grid">
-
         <div class="summary-item">
           <strong>Android Version</strong>
           <span>
@@ -386,7 +424,7 @@
         <div class="summary-item">
           <strong>Root Availability</strong>
           <span>
-            Whether root access is available on the device.
+            Whether root access is available.
             The value is yes or no.
           </span>
         </div>
@@ -399,7 +437,6 @@
             submission limits.
           </span>
         </div>
-
       </div>
 
       <h3>1.2 Why We Collect This Information</h3>
@@ -452,9 +489,9 @@
 
       <div class="info-box">
         Anonymous authentication does not mean that all network
-        activity is anonymous. Internet service providers and
-        infrastructure providers may process technical connection
-        information such as IP addresses.
+        activity is anonymous. Internet infrastructure providers
+        may process technical connection information, such as
+        IP addresses and connection metadata.
       </div>
 
       <h3>1.5 Diagnostic Submission Frequency</h3>
@@ -469,7 +506,7 @@
 
       <p>
         The diagnostic payload described in this policy does not
-        request or intentionally transmit the following information:
+        request or intentionally transmit:
       </p>
 
       <ul>
@@ -484,8 +521,8 @@
       </ul>
 
       <p>
-        This statement describes the diagnostic payload, not every
-        item of technical metadata that may be processed by network
+        This describes the diagnostic payload, not every item
+        of technical metadata that may be processed by network
         infrastructure or third-party service providers.
       </p>
 
@@ -493,7 +530,7 @@
 
       <p>
         Accepted diagnostic records are stored in the developer's
-        Supabase project. Supabase provides the authentication,
+        Supabase project. Supabase provides authentication,
         server-side processing, and database infrastructure.
       </p>
 
@@ -573,8 +610,8 @@
       </ul>
 
       <p>
-        These connections are used to retrieve public board
-        definitions and partition tables from:
+        These connections retrieve public board definitions and
+        partition tables from:
       </p>
 
       <p>
@@ -587,10 +624,6 @@
       </p>
 
       <h3>1.11 Third-Party Service Providers</h3>
-
-      <p>
-        The application uses the following external services:
-      </p>
 
       <ul>
         <li>
@@ -605,11 +638,6 @@
           and partition information.
         </li>
       </ul>
-
-      <p>
-        These providers may process technical information
-        according to their respective privacy policies and terms.
-      </p>
 
       <h3>1.12 Advertising and Data Selling</h3>
 
@@ -664,14 +692,14 @@
           binaries writes directly to non-volatile flash memory.
           Incorrect firmware, incompatible memory offsets, or
           interruptions during operations may make a microcontroller
-          temporarily or permanently unusable until recovered.
+          unusable until recovered.
         </li>
 
         <li>
           <strong>eFuse and Security Irreversibility:</strong>
-          Some chip security and eFuse operations may be
-          irreversible. Verify the target chip and firmware
-          configuration before proceeding.
+          Some chip security and eFuse operations may be irreversible.
+          Verify the target chip and firmware configuration before
+          proceeding.
         </li>
 
         <li>
@@ -716,8 +744,8 @@
       </p>
 
       <p>
-        The updated policy will be published through the
-        application's official distribution or project channels.
+        Updated policies will be published through the application's
+        official distribution or project channels.
       </p>
 
       <p>
@@ -733,12 +761,11 @@
 
       <p>
         Please review the disclosures above and confirm each
-        statement before returning to Esp_Droid_Flash.
+        statement before completing this process.
       </p>
 
       <label class="check-row" for="chkRead">
         <input type="checkbox" id="chkRead" />
-
         <span class="check-label">
           I have read and understood the complete Privacy Policy
           and Terms &amp; Conditions.
@@ -747,7 +774,6 @@
 
       <label class="check-row" for="chkData">
         <input type="checkbox" id="chkData" />
-
         <span class="check-label">
           I understand that Esp_Droid_Flash collects and transmits
           limited device diagnostic information, including Android
@@ -760,7 +786,6 @@
 
       <label class="check-row" for="chkTerms">
         <input type="checkbox" id="chkTerms" />
-
         <span class="check-label">
           I understand and agree to the Terms &amp; Conditions,
           including the risks associated with firmware flashing
@@ -769,13 +794,27 @@
       </label>
 
       <div class="status-banner" id="statusBanner">
-        <span id="statusText">
-          0 of 3 confirmations completed.
-        </span>
 
-        <a href="#" class="btn-return" id="manualReturnBtn">
-          Return to Esp_Droid_Flash
-        </a>
+        <div class="success-icon" aria-hidden="true">✓</div>
+
+        <div>
+          <div class="status-title" id="statusTitle">
+            Confirmation Required
+          </div>
+
+          <div class="status-description" id="statusText">
+            0 of 3 confirmations completed.
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="btn-close"
+          id="closeTabBtn"
+        >
+          Close Tab
+        </button>
+
       </div>
     </section>
 
@@ -800,53 +839,16 @@
       const statusBanner =
         document.getElementById("statusBanner");
 
+      const statusTitle =
+        document.getElementById("statusTitle");
+
       const statusText =
         document.getElementById("statusText");
 
-      const manualReturnBtn =
-        document.getElementById("manualReturnBtn");
+      const closeTabBtn =
+        document.getElementById("closeTabBtn");
 
-      const params =
-        new URLSearchParams(window.location.search);
-
-      const stateNonce =
-        params.get("state") || "";
-
-      let redirectTriggered = false;
-
-      function buildDeepLink() {
-        const url = new URL("espdroidflash://consent");
-
-        url.searchParams.set("status", "accepted");
-
-        if (stateNonce) {
-          url.searchParams.set("state", stateNonce);
-        }
-
-        return url.toString();
-      }
-
-      function triggerAppReturn() {
-        if (redirectTriggered) return;
-
-        redirectTriggered = true;
-
-        const deepLink = buildDeepLink();
-
-        manualReturnBtn.href = deepLink;
-        manualReturnBtn.style.display = "inline-block";
-
-        statusBanner.classList.remove("error");
-        statusBanner.classList.add("ready");
-
-        statusText.textContent =
-          "All confirmations completed. Returning to the app...";
-
-        // Automatic return after all three confirmations.
-        setTimeout(function () {
-          window.location.href = deepLink;
-        }, 500);
-      }
+      let consentCompleted = false;
 
       function evaluateConsent() {
         let checkedCount = 0;
@@ -863,13 +865,24 @@
         });
 
         if (checkedCount === checkboxes.length) {
-          triggerAppReturn();
+          if (!consentCompleted) {
+            consentCompleted = true;
+
+            statusBanner.classList.add("ready");
+
+            statusTitle.textContent =
+              "Privacy Policy Accepted ✓";
+
+            statusText.textContent =
+              "All confirmations completed. You may now close this tab.";
+          }
         } else {
-          redirectTriggered = false;
+          consentCompleted = false;
 
-          statusBanner.classList.remove("ready", "error");
+          statusBanner.classList.remove("ready");
 
-          manualReturnBtn.style.display = "none";
+          statusTitle.textContent =
+            "Confirmation Required";
 
           statusText.textContent =
             checkedCount + " of " +
@@ -885,18 +898,26 @@
         );
       });
 
-      // Allow the user to manually return if automatic
-      // custom-scheme navigation is blocked by the browser.
-      manualReturnBtn.addEventListener("click", function (event) {
-        event.preventDefault();
+      closeTabBtn.addEventListener("click", function () {
+        if (!consentCompleted) return;
 
-        if (
-          checkboxes.every(function (checkbox) {
-            return checkbox.checked;
-          })
-        ) {
-          window.location.href = buildDeepLink();
-        }
+        statusTitle.textContent =
+          "Privacy Policy Accepted ✓";
+
+        statusText.textContent =
+          "You can close this browser tab.";
+
+        // Attempt to close the current tab.
+        // Browsers may block this for tabs not opened by JavaScript.
+        window.close();
+
+        // If the browser blocks closing, leave a clear instruction.
+        setTimeout(function () {
+          if (!document.hidden) {
+            statusText.textContent =
+              "Privacy Policy accepted. You may close this tab manually.";
+          }
+        }, 300);
       });
 
     })();
