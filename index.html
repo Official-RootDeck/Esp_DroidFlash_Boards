@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07111B" />
   <title>Esp_Droid_Flash — Privacy Policy & Terms of Use</title>
+
   <style>
     :root {
       --bg-primary: #07111B;
@@ -27,7 +29,8 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Inter, sans-serif;
       background-color: var(--bg-primary);
       color: var(--text-primary);
       line-height: 1.6;
@@ -119,12 +122,14 @@
     }
 
     code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-family: ui-monospace, SFMono-Regular, Menlo,
+        Consolas, monospace;
       font-size: 12.5px;
       color: var(--accent);
       background: var(--bg-elevated);
       padding: 2px 6px;
       border-radius: 5px;
+      overflow-wrap: anywhere;
     }
 
     .summary-grid {
@@ -166,12 +171,28 @@
       border-radius: 10px;
       padding: 12px 14px;
       margin-top: 10px;
+      margin-bottom: 12px;
       font-size: 13.5px;
       color: #F8D399;
     }
 
+    .info-box {
+      background: var(--accent-dim);
+      border: 1px solid rgba(54, 197, 216, 0.35);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      margin-bottom: 12px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
     .consent-card {
-      background: linear-gradient(180deg, var(--bg-surface) 0%, #0A1826 100%);
+      background: linear-gradient(
+        180deg,
+        var(--bg-surface) 0%,
+        #0A1826 100%
+      );
       border: 1px solid rgba(54, 197, 216, 0.45);
       border-radius: 14px;
       padding: 20px 18px;
@@ -188,7 +209,8 @@
       border: 1px solid var(--border);
       margin-bottom: 10px;
       cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      transition: border-color 0.15s ease,
+        background 0.15s ease;
       user-select: none;
     }
 
@@ -283,189 +305,556 @@
     }
   </style>
 </head>
+
 <body>
   <div class="container">
+
     <header>
-      <div class="badge">Esp_Droid_Flash • Legal &amp; Data Transparency</div>
+      <div class="badge">
+        Esp_Droid_Flash • Legal &amp; Data Transparency
+      </div>
+
       <h1>Privacy Policy &amp; Terms of Use</h1>
-      <p class="subtitle">Effective Date: December 2026 • Developer: MD. Nirob (Official-RootDeck)</p>
+
+      <p class="subtitle">
+        Effective Date: December 2026 • Developer:
+        MD. Nirob (Official-RootDeck)
+      </p>
     </header>
 
-    <!-- SECTION 1: TRANSPARENT DATA DISCLOSURE -->
+    <!-- SECTION 1: DATA COLLECTION -->
     <section class="card">
-      <h2>1. Data Transparency: What the App Collects &amp; Stores</h2>
+      <h2>1. Data Transparency: What This App Collects</h2>
+
+      <div class="warning-box">
+        <strong>Important Data Collection Notice:</strong>
+        Esp_Droid_Flash collects and transmits limited device
+        diagnostic information to a developer-managed Supabase
+        backend when its diagnostic submission feature operates.
+        Please read this section before accepting the policy.
+      </div>
+
       <p>
-        <strong>Esp_Droid_Flash does not collect, sell, or transmit personal data to any developer server.</strong>
-        The app contains no user accounts, no advertising SDKs, no third-party analytics trackers, and no background telemetry.
+        Esp_Droid_Flash is an open-source Android hardware utility.
+        The application does not require users to provide a name
+        or email address for its diagnostic feature. However, it
+        uses Supabase anonymous authentication to associate
+        diagnostic submissions with an anonymous user identifier.
+      </p>
+
+      <h3>1.1 Diagnostic Information Collected</h3>
+
+      <p>
+        The application collects the following device information
+        for diagnostic and compatibility purposes:
       </p>
 
       <div class="summary-grid">
+
         <div class="summary-item">
-          <strong>Zero Cloud Tracking</strong>
-          <span>Your name, email, location, contacts, USB serial numbers, and firmware binaries are never uploaded anywhere.</span>
+          <strong>Android Version</strong>
+          <span>
+            Android operating system version and API level.
+            Example: Android 14 (API 34).
+          </span>
         </div>
+
         <div class="summary-item">
-          <strong>Local-Only Device Check</strong>
-          <span>Saves <code>device_info.json</code> in private app storage with <code>manufacturer</code>, <code>model</code>, <code>android_level</code>, and <code>otg_access</code>.</span>
+          <strong>RAM and ROM</strong>
+          <span>
+            Device RAM and ROM capacity information.
+            Example: 8GB-128GB.
+          </span>
         </div>
+
         <div class="summary-item">
-          <strong>Local Cache &amp; Firmware Staging</strong>
-          <span>Temporarily stages selected <code>.bin</code> files in private app cache and deletes temporary copies after flashing completes.</span>
+          <strong>Storage Capacity</strong>
+          <span>
+            Device storage capacity information.
+            Example: 128GB.
+          </span>
         </div>
+
         <div class="summary-item">
-          <strong>GitHub Board Catalog Requests</strong>
-          <span>Connects via HTTPS solely to <code>github.com</code> / <code>raw.githubusercontent.com</code> (<code>Official-RootDeck/Esp_DroidFlash_Boards</code>) to download board lists and <code>partition.csv</code> files.</span>
+          <strong>OTG Availability</strong>
+          <span>
+            Whether USB OTG functionality is available.
+            The value is yes or no.
+          </span>
         </div>
+
+        <div class="summary-item">
+          <strong>Root Availability</strong>
+          <span>
+            Whether root access is available on the device.
+            The value is yes or no.
+          </span>
+        </div>
+
+        <div class="summary-item">
+          <strong>Anonymous Identifier</strong>
+          <span>
+            A Supabase-generated anonymous user ID used to
+            associate diagnostic submissions and enforce
+            submission limits.
+          </span>
+        </div>
+
       </div>
 
-      <h3>Optional User-Initiated Actions</h3>
+      <h3>1.2 Why We Collect This Information</h3>
+
+      <p>
+        Diagnostic information is collected to help the developer:
+      </p>
+
+      <ul>
+        <li>Understand device and Android version compatibility.</li>
+        <li>Identify hardware-related compatibility problems.</li>
+        <li>Evaluate OTG and root availability across devices.</li>
+        <li>Improve application stability and reliability.</li>
+        <li>Investigate reported technical issues.</li>
+      </ul>
+
+      <h3>1.3 How Information Is Transmitted</h3>
+
+      <p>
+        Diagnostic submissions are transmitted over HTTPS to a
+        developer-managed Supabase Edge Function.
+      </p>
+
+      <p>
+        The server validates the submitted information and stores
+        accepted diagnostic records in the developer's protected
+        Supabase database.
+      </p>
+
+      <p>
+        The Android application uses a public Supabase Publishable
+        Key and a dynamically obtained anonymous authentication
+        session. Privileged server credentials are not intended
+        to be included in the application.
+      </p>
+
+      <h3>1.4 Anonymous Authentication</h3>
+
+      <p>
+        The application uses Supabase anonymous authentication.
+        This creates an anonymous account identifier without
+        requiring the user to provide a name or email address.
+      </p>
+
+      <p>
+        The anonymous identifier allows the backend to associate
+        diagnostic records with the same anonymous account.
+        It is not a verified real-world identity.
+      </p>
+
+      <div class="info-box">
+        Anonymous authentication does not mean that all network
+        activity is anonymous. Internet service providers and
+        infrastructure providers may process technical connection
+        information such as IP addresses.
+      </div>
+
+      <h3>1.5 Diagnostic Submission Frequency</h3>
+
+      <p>
+        The backend enforces a maximum of one accepted diagnostic
+        record per anonymous user per UTC calendar day.
+        Additional submissions within the same period may be rejected.
+      </p>
+
+      <h3>1.6 Information Not Intentionally Included in the Diagnostic Payload</h3>
+
+      <p>
+        The diagnostic payload described in this policy does not
+        request or intentionally transmit the following information:
+      </p>
+
+      <ul>
+        <li>Your name or email address.</li>
+        <li>Your phone number or contacts.</li>
+        <li>Your messages or call history.</li>
+        <li>Your GPS location or precise location coordinates.</li>
+        <li>USB device serial numbers.</li>
+        <li>Your selected firmware binaries.</li>
+        <li>Your personal documents or photographs.</li>
+        <li>Your passwords or private authentication credentials.</li>
+      </ul>
+
+      <p>
+        This statement describes the diagnostic payload, not every
+        item of technical metadata that may be processed by network
+        infrastructure or third-party service providers.
+      </p>
+
+      <h3>1.7 Data Storage and Security</h3>
+
+      <p>
+        Accepted diagnostic records are stored in the developer's
+        Supabase project. Supabase provides the authentication,
+        server-side processing, and database infrastructure.
+      </p>
+
+      <p>
+        The backend uses server-side validation, authentication,
+        database permissions, and access controls to protect
+        diagnostic records.
+      </p>
+
+      <p>
+        The developer does not intentionally sell diagnostic
+        information or use it for targeted advertising.
+      </p>
+
+      <p>
+        No absolute guarantee of security can be made for data
+        transmitted or stored over the internet.
+      </p>
+
+      <h3>1.8 Data Retention and Deletion</h3>
+
+      <p>
+        Diagnostic information may be retained in the developer's
+        Supabase database for application maintenance, compatibility
+        research, and technical troubleshooting.
+      </p>
+
+      <p>
+        Records are subject to the developer's configured retention
+        and deletion procedures. No fixed deletion period is
+        promised unless separately published by the developer.
+      </p>
+
+      <p>
+        Clearing application storage or uninstalling the application
+        does not automatically guarantee deletion of diagnostic
+        records already submitted to the server.
+      </p>
+
+      <h3>1.9 Local Device Data</h3>
+
       <ul>
         <li>
-          <strong>Diagnostic Logs:</strong> Flashing logs remain strictly on your device. Sensitive file paths, URIs, and USB serial numbers are automatically redacted before export, and logs are only shared if you manually export them or open GitHub Issues via <em>Report Error</em>.
+          <strong>Device Information:</strong>
+          Device information may also be processed locally for
+          diagnostic purposes.
         </li>
+
         <li>
-          <strong>App Preferences:</strong> Your consent status, baud rate, and flash preferences are stored locally on your device using Android DataStore and are deleted when you clear app storage or uninstall the app.
+          <strong>Firmware Cache:</strong>
+          Selected firmware files may be temporarily staged in
+          private application cache for flashing operations.
+        </li>
+
+        <li>
+          <strong>App Preferences:</strong>
+          Settings, consent status, baud rate, and flash preferences
+          may be stored locally using Android DataStore.
+        </li>
+
+        <li>
+          <strong>Diagnostic Logs:</strong>
+          Flashing logs remain on the device unless you explicitly
+          export or share them.
         </li>
       </ul>
+
+      <h3>1.10 GitHub Network Requests</h3>
+
+      <p>
+        The application connects over HTTPS to:
+      </p>
+
+      <ul>
+        <li><code>github.com</code></li>
+        <li><code>raw.githubusercontent.com</code></li>
+      </ul>
+
+      <p>
+        These connections are used to retrieve public board
+        definitions and partition tables from:
+      </p>
+
+      <p>
+        <code>Official-RootDeck/Esp_DroidFlash_Boards</code>
+      </p>
+
+      <p>
+        GitHub processes these requests according to its own
+        privacy policy.
+      </p>
+
+      <h3>1.11 Third-Party Service Providers</h3>
+
+      <p>
+        The application uses the following external services:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Supabase:</strong>
+          Anonymous authentication, diagnostic submission
+          processing, and database storage.
+        </li>
+
+        <li>
+          <strong>GitHub:</strong>
+          Hosting and delivery of public board definitions
+          and partition information.
+        </li>
+      </ul>
+
+      <p>
+        These providers may process technical information
+        according to their respective privacy policies and terms.
+      </p>
+
+      <h3>1.12 Advertising and Data Selling</h3>
+
+      <p>
+        The application does not intentionally include advertising
+        SDKs or sell diagnostic records to advertising companies.
+      </p>
     </section>
 
-    <!-- SECTION 2: PERMISSIONS & HARDWARE ACCESS -->
+    <!-- SECTION 2: PERMISSIONS -->
     <section class="card">
       <h2>2. Device Permissions &amp; USB Host Access</h2>
+
       <ul>
         <li>
-          <strong>Android USB Host (OTG):</strong> Used exclusively to detect, communicate with, and flash connected Espressif microcontrollers (ESP32 / ESP8266 family) and USB-UART bridges (CP210x, CH340/CH341/CH9102, FTDI, PL2303, Native USB).
+          <strong>Android USB Host (OTG):</strong>
+          Used to detect, communicate with, and flash connected
+          Espressif microcontrollers (ESP32 / ESP8266 family)
+          and compatible USB-UART bridges, including CP210x,
+          CH340/CH341/CH9102, FTDI, PL2303, and Native USB.
         </li>
+
         <li>
-          <strong>Storage Access Framework (Document Picker):</strong> Grants one-time read access only to the specific <code>.bin</code> or <code>.csv</code> files you explicitly select. The app never scans your storage broadly.
+          <strong>Storage Access Framework:</strong>
+          Requests access to specific firmware or CSV files
+          that you explicitly select through the Android
+          document picker.
         </li>
+
         <li>
-          <strong>Internet Access:</strong> Used only to fetch public board definitions and partition tables from the official GitHub repository.
+          <strong>Internet Access:</strong>
+          Used for diagnostic submissions to Supabase and
+          retrieval of public board definitions and partition
+          tables from GitHub.
         </li>
       </ul>
     </section>
 
-    <!-- SECTION 3: TERMS & CONDITIONS -->
+    <!-- SECTION 3: TERMS -->
     <section class="card">
       <h2>3. Terms &amp; Conditions of Use</h2>
+
       <p>
-        By using <strong>Esp_Droid_Flash</strong>, you agree to the following hardware and software terms:
+        By using Esp_Droid_Flash, you acknowledge the following
+        hardware and software terms:
       </p>
+
       <ul>
         <li>
-          <strong>Hardware &amp; Firmware Responsibility:</strong> Flashing low-level bootloader, partition table, or application binaries writes directly to non-volatile flash memory. Incorrect memory offsets, incompatible firmware binaries, or power/USB disconnection during write or erase operations can render a microcontroller unbootable until reflashed.
+          <strong>Hardware &amp; Firmware Responsibility:</strong>
+          Flashing bootloader, partition table, or application
+          binaries writes directly to non-volatile flash memory.
+          Incorrect firmware, incompatible memory offsets, or
+          interruptions during operations may make a microcontroller
+          temporarily or permanently unusable until recovered.
         </li>
+
         <li>
-          <strong>eFuse &amp; Security Irreversibility:</strong> You are solely responsible for verifying firmware images, flash modes, and target chip compatibility before initiating flash or erase commands.
+          <strong>eFuse and Security Irreversibility:</strong>
+          Some chip security and eFuse operations may be
+          irreversible. Verify the target chip and firmware
+          configuration before proceeding.
         </li>
+
         <li>
-          <strong>No Unsolicited Modification:</strong> You agree to flash only hardware and firmware you own or have explicit authorization to modify.
+          <strong>Authorized Hardware:</strong>
+          You agree to modify only hardware that you own or
+          have explicit authorization to modify.
         </li>
+
         <li>
-          <strong>Disclaimer of Warranty:</strong> The software is provided <em>"AS IS"</em> without warranties of any kind. The developer shall not be liable for damaged development boards, bricked devices, corrupted flash memory, or data loss arising from firmware flashing operations.
+          <strong>Disclaimer of Warranty:</strong>
+          The software is provided "AS IS", without warranties
+          of any kind, to the extent permitted by applicable law.
+        </li>
+
+        <li>
+          <strong>Limitation of Liability:</strong>
+          To the extent permitted by applicable law, the developer
+          is not responsible for damage, data loss, or hardware
+          malfunction arising from improper use, incompatible
+          firmware, or interrupted flashing operations.
+          Nothing in these terms excludes liability that cannot
+          legally be excluded.
         </li>
       </ul>
+
       <div class="warning-box">
-        <strong>Safety Notice:</strong> Always use a reliable USB-OTG cable and maintain stable power during erase and write operations. Do not unplug your board while flashing is in progress.
+        <strong>Safety Notice:</strong>
+        Always use a reliable USB-OTG cable and maintain stable
+        power during erase and write operations. Do not disconnect
+        your board while flashing is in progress.
       </div>
     </section>
 
-    <!-- SECTION 4: AUTOMATIC CONSENT & APP RETURN -->
-    <section class="consent-card" id="consentSection">
-      <h2>4. Confirm &amp; Return to Esp_Droid_Flash</h2>
+    <!-- SECTION 4: POLICY UPDATES -->
+    <section class="card">
+      <h2>4. Privacy Policy Updates</h2>
+
       <p>
-        
+        This Privacy Policy may be updated when application
+        functionality, data collection practices, or applicable
+        requirements change.
+      </p>
+
+      <p>
+        The updated policy will be published through the
+        application's official distribution or project channels.
+      </p>
+
+      <p>
+        Users should review this policy periodically.
+        The effective date at the top indicates the latest
+        published version.
+      </p>
+    </section>
+
+    <!-- SECTION 5: CONSENT -->
+    <section class="consent-card" id="consentSection">
+      <h2>5. Review &amp; Confirm Your Consent</h2>
+
+      <p>
+        Please review the disclosures above and confirm each
+        statement before returning to Esp_Droid_Flash.
       </p>
 
       <label class="check-row" for="chkRead">
         <input type="checkbox" id="chkRead" />
-        <span class="check-label">I have read and understood the complete Privacy Policy and Terms &amp; Conditions above.</span>
+
+        <span class="check-label">
+          I have read and understood the complete Privacy Policy
+          and Terms &amp; Conditions.
+        </span>
       </label>
 
       <label class="check-row" for="chkData">
         <input type="checkbox" id="chkData" />
-        <span class="check-label">I understand that Esp_Droid_Flash stores settings/cache locally on my device and fetches board catalogs from GitHub without collecting personal telemetry.</span>
+
+        <span class="check-label">
+          I understand that Esp_Droid_Flash collects and transmits
+          limited device diagnostic information, including Android
+          version, RAM/ROM capacity, storage capacity, OTG availability,
+          and root availability, to the developer-managed Supabase
+          backend. I also understand that anonymous authentication
+          is used to associate submissions with an anonymous user ID.
+        </span>
       </label>
 
       <label class="check-row" for="chkTerms">
         <input type="checkbox" id="chkTerms" />
-        <span class="check-label">I completely agree to the Terms &amp; Conditions and accept full responsibility for firmware flashing operations on my hardware.</span>
+
+        <span class="check-label">
+          I understand and agree to the Terms &amp; Conditions,
+          including the risks associated with firmware flashing
+          operations on hardware I own or am authorized to modify.
+        </span>
       </label>
 
       <div class="status-banner" id="statusBanner">
-        <span id="statusText">.</span>
-        <a href="#" class="btn-return" id="manualReturnBtn">Confirm Submission</a>
+        <span id="statusText">
+          0 of 3 confirmations completed.
+        </span>
+
+        <a href="#" class="btn-return" id="manualReturnBtn">
+          Return to Esp_Droid_Flash
+        </a>
       </div>
     </section>
 
     <footer>
-      Esp_Droid_Flash • Built by MD. Nirob • Open-Source Hardware Utility
+      Esp_Droid_Flash • Built by MD. Nirob • Official-RootDeck
+      <br />
+      Open-Source Hardware Utility
     </footer>
+
   </div>
 
   <script>
     (function () {
+      "use strict";
+
       const checkboxes = [
         document.getElementById("chkRead"),
         document.getElementById("chkData"),
         document.getElementById("chkTerms")
       ];
-      const statusBanner = document.getElementById("statusBanner");
-      const statusText = document.getElementById("statusText");
-      const manualReturnBtn = document.getElementById("manualReturnBtn");
 
-      // Extract the nonce passed by ConsentManager (?state=...)
-      const params = new URLSearchParams(window.location.search);
-      const stateNonce = params.get("state") || "";
+      const statusBanner =
+        document.getElementById("statusBanner");
 
-      function buildDeepLink() {
-        const url = new URL("espdroidflash://consent");
-        url.searchParams.set("status", "accepted");
-        if (stateNonce) {
-          url.searchParams.set("state", stateNonce);
-        }
-        return url.toString();
-      }
+      const statusText =
+        document.getElementById("statusText");
+
+      const manualReturnBtn =
+        document.getElementById("manualReturnBtn");
+
+      const params =
+        new URLSearchParams(window.location.search);
+
+      const stateNonce =
+        params.get("state") || "";
 
       let redirectTriggered = false;
 
+      function buildDeepLink() {
+        const url = new URL("espdroidflash://consent");
+
+        url.searchParams.set("status", "accepted");
+
+        if (stateNonce) {
+          url.searchParams.set("state", stateNonce);
+        }
+
+        return url.toString();
+      }
+
       function triggerAppReturn() {
         if (redirectTriggered) return;
+
         redirectTriggered = true;
 
         const deepLink = buildDeepLink();
+
         manualReturnBtn.href = deepLink;
         manualReturnBtn.style.display = "inline-block";
 
         statusBanner.classList.remove("error");
         statusBanner.classList.add("ready");
 
-        if (!stateNonce) {
-          statusText.textContent =
-           "";
-        } else {
-          statusText.textContent = "";
-        }
+        statusText.textContent =
+          "All confirmations completed. Returning to the app...";
 
-        // Short visual confirmation before invoking custom scheme deep link
-        setTimeout(() => {
-          window.location.replace(deepLink);
-
-          // Fallback attempt to close tab if browser allows script-initiated close
-          setTimeout(() => {
-            try {
-              window.close();
-            } catch (_) {}
-          }, 400);
-        }, 350);
+        // Automatic return after all three confirmations.
+        setTimeout(function () {
+          window.location.href = deepLink;
+        }, 500);
       }
 
       function evaluateConsent() {
         let checkedCount = 0;
 
-        checkboxes.forEach((cb) => {
-          const row = cb.closest(".check-row");
-          if (cb.checked) {
+        checkboxes.forEach(function (checkbox) {
+          const row = checkbox.closest(".check-row");
+
+          if (checkbox.checked) {
             checkedCount++;
             row.classList.add("checked");
           } else {
@@ -477,17 +866,40 @@
           triggerAppReturn();
         } else {
           redirectTriggered = false;
+
           statusBanner.classList.remove("ready", "error");
+
           manualReturnBtn.style.display = "none";
+
           statusText.textContent =
-            checkedCount + " of " + checkboxes.length + " confirmed";
+            checkedCount + " of " +
+            checkboxes.length +
+            " confirmations completed.";
         }
       }
 
-      checkboxes.forEach((cb) => {
-        cb.addEventListener("change", evaluateConsent);
+      checkboxes.forEach(function (checkbox) {
+        checkbox.addEventListener(
+          "change",
+          evaluateConsent
+        );
       });
+
+      // Allow the user to manually return if automatic
+      // custom-scheme navigation is blocked by the browser.
+      manualReturnBtn.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        if (
+          checkboxes.every(function (checkbox) {
+            return checkbox.checked;
+          })
+        ) {
+          window.location.href = buildDeepLink();
+        }
+      });
+
     })();
   </script>
 </body>
-</html>
+  </html>
