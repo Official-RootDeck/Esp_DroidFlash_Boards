@@ -30,7 +30,7 @@
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
         Roboto, Inter, sans-serif;
-      background-color: var(--bg-primary);
+      background: var(--bg-primary);
       color: var(--text-primary);
       line-height: 1.6;
       padding: 20px 16px 48px;
@@ -65,7 +65,6 @@
     h1 {
       font-size: 24px;
       font-weight: 700;
-      letter-spacing: -0.01em;
       margin-bottom: 6px;
     }
 
@@ -169,8 +168,7 @@
       border: 1px solid rgba(245, 176, 65, 0.35);
       border-radius: 10px;
       padding: 12px 14px;
-      margin-top: 10px;
-      margin-bottom: 12px;
+      margin: 10px 0 12px;
       font-size: 13.5px;
       color: #F8D399;
     }
@@ -180,8 +178,7 @@
       border: 1px solid rgba(54, 197, 216, 0.35);
       border-radius: 10px;
       padding: 12px 14px;
-      margin-top: 10px;
-      margin-bottom: 12px;
+      margin: 10px 0 12px;
       font-size: 13.5px;
       color: var(--text-secondary);
     }
@@ -258,81 +255,61 @@
 
     .status-banner {
       margin-top: 14px;
-      padding: 16px;
-      border-radius: 12px;
+      padding: 14px;
+      border-radius: 10px;
       font-size: 13.5px;
       background: var(--bg-elevated);
       border: 1px solid var(--border);
       color: var(--text-secondary);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
       text-align: center;
-      gap: 12px;
       transition: all 0.2s ease;
     }
 
     .status-banner.ready {
-      background: rgba(46, 212, 122, 0.09);
-      border-color: rgba(46, 212, 122, 0.5);
+      background: rgba(46, 212, 122, 0.10);
+      border-color: rgba(46, 212, 122, 0.45);
       color: #9FF3C4;
     }
 
     .success-icon {
       display: none;
-      width: 44px;
-      height: 44px;
+      width: 42px;
+      height: 42px;
+      margin: 0 auto 10px;
       border-radius: 50%;
       background: rgba(46, 212, 122, 0.15);
       border: 1px solid rgba(46, 212, 122, 0.5);
       color: var(--success);
-      font-size: 23px;
-      font-weight: 700;
-      align-items: center;
-      justify-content: center;
+      font-size: 24px;
+      font-weight: bold;
+      line-height: 40px;
     }
 
     .status-banner.ready .success-icon {
-      display: flex;
+      display: block;
     }
 
-    .status-title {
-      font-size: 15px;
+    .success-title {
+      display: block;
+      font-size: 16px;
       font-weight: 700;
-      color: var(--text-primary);
+      margin-bottom: 5px;
     }
 
-    .status-description {
-      font-size: 12.5px;
-      color: var(--text-secondary);
+    .success-description {
+      display: block;
+      font-size: 13px;
+      color: #9FF3C4;
     }
 
-    .btn-close {
+    .close-hint {
       display: none;
-      width: 100%;
-      max-width: 260px;
-      background: var(--accent);
-      color: #04131C;
-      font-weight: 700;
-      font-size: 14px;
-      border: none;
-      border-radius: 9px;
-      padding: 12px 18px;
-      cursor: pointer;
-      transition: opacity 0.15s ease,
-        transform 0.15s ease;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
     }
 
-    .btn-close:hover {
-      opacity: 0.9;
-      transform: translateY(-1px);
-    }
-
-    .btn-close:active {
-      transform: scale(0.98);
-    }
-
-    .status-banner.ready .btn-close {
+    .status-banner.ready .close-hint {
       display: block;
     }
 
@@ -391,66 +368,48 @@
       <div class="summary-grid">
         <div class="summary-item">
           <strong>Android Version</strong>
-          <span>
-            Android operating system version and API level.
-            Example: Android 14 (API 34).
-          </span>
+          <span>Android version and API level.</span>
         </div>
 
         <div class="summary-item">
           <strong>RAM and ROM</strong>
-          <span>
-            Device RAM and ROM capacity information.
-            Example: 8GB-128GB.
-          </span>
+          <span>Device RAM and ROM capacity information.</span>
         </div>
 
         <div class="summary-item">
           <strong>Storage Capacity</strong>
-          <span>
-            Device storage capacity information.
-            Example: 128GB.
-          </span>
+          <span>Device storage capacity information.</span>
         </div>
 
         <div class="summary-item">
           <strong>OTG Availability</strong>
-          <span>
-            Whether USB OTG functionality is available.
-            The value is yes or no.
-          </span>
+          <span>Whether USB OTG functionality is available (yes/no).</span>
         </div>
 
         <div class="summary-item">
           <strong>Root Availability</strong>
-          <span>
-            Whether root access is available.
-            The value is yes or no.
-          </span>
+          <span>Whether root access is available (yes/no).</span>
         </div>
 
         <div class="summary-item">
           <strong>Anonymous Identifier</strong>
           <span>
-            A Supabase-generated anonymous user ID used to
-            associate diagnostic submissions and enforce
-            submission limits.
+            A Supabase-generated anonymous user ID used to associate
+            diagnostic submissions and enforce submission limits.
           </span>
         </div>
       </div>
 
       <h3>1.2 Why We Collect This Information</h3>
 
-      <p>
-        Diagnostic information is collected to help the developer:
-      </p>
+      <p>Diagnostic information helps the developer:</p>
 
       <ul>
         <li>Understand device and Android version compatibility.</li>
         <li>Identify hardware-related compatibility problems.</li>
         <li>Evaluate OTG and root availability across devices.</li>
         <li>Improve application stability and reliability.</li>
-        <li>Investigate reported technical issues.</li>
+        <li>Investigate technical issues.</li>
       </ul>
 
       <h3>1.3 How Information Is Transmitted</h3>
@@ -461,7 +420,7 @@
       </p>
 
       <p>
-        The server validates the submitted information and stores
+        The server validates submitted information and stores
         accepted diagnostic records in the developer's protected
         Supabase database.
       </p>
@@ -489,9 +448,9 @@
 
       <div class="info-box">
         Anonymous authentication does not mean that all network
-        activity is anonymous. Internet infrastructure providers
-        may process technical connection information, such as
-        IP addresses and connection metadata.
+        activity is anonymous. Internet service providers and
+        infrastructure providers may process technical connection
+        information such as IP addresses.
       </div>
 
       <h3>1.5 Diagnostic Submission Frequency</h3>
@@ -521,8 +480,8 @@
       </ul>
 
       <p>
-        This describes the diagnostic payload, not every item
-        of technical metadata that may be processed by network
+        This statement describes the diagnostic payload, not every
+        item of technical metadata that may be processed by network
         infrastructure or third-party service providers.
       </p>
 
@@ -530,7 +489,7 @@
 
       <p>
         Accepted diagnostic records are stored in the developer's
-        Supabase project. Supabase provides authentication,
+        Supabase project. Supabase provides the authentication,
         server-side processing, and database infrastructure.
       </p>
 
@@ -600,9 +559,7 @@
 
       <h3>1.10 GitHub Network Requests</h3>
 
-      <p>
-        The application connects over HTTPS to:
-      </p>
+      <p>The application connects over HTTPS to:</p>
 
       <ul>
         <li><code>github.com</code></li>
@@ -638,6 +595,11 @@
           and partition information.
         </li>
       </ul>
+
+      <p>
+        These providers may process technical information
+        according to their respective privacy policies and terms.
+      </p>
 
       <h3>1.12 Advertising and Data Selling</h3>
 
@@ -692,14 +654,14 @@
           binaries writes directly to non-volatile flash memory.
           Incorrect firmware, incompatible memory offsets, or
           interruptions during operations may make a microcontroller
-          unusable until recovered.
+          temporarily or permanently unusable until recovered.
         </li>
 
         <li>
           <strong>eFuse and Security Irreversibility:</strong>
-          Some chip security and eFuse operations may be irreversible.
-          Verify the target chip and firmware configuration before
-          proceeding.
+          Some chip security and eFuse operations may be
+          irreversible. Verify the target chip and firmware
+          configuration before proceeding.
         </li>
 
         <li>
@@ -744,8 +706,8 @@
       </p>
 
       <p>
-        Updated policies will be published through the application's
-        official distribution or project channels.
+        The updated policy will be published through the
+        application's official distribution or project channels.
       </p>
 
       <p>
@@ -761,7 +723,7 @@
 
       <p>
         Please review the disclosures above and confirm each
-        statement before completing this process.
+        statement before completing the consent process.
       </p>
 
       <label class="check-row" for="chkRead">
@@ -794,27 +756,9 @@
       </label>
 
       <div class="status-banner" id="statusBanner">
-
-        <div class="success-icon" aria-hidden="true">✓</div>
-
-        <div>
-          <div class="status-title" id="statusTitle">
-            Confirmation Required
-          </div>
-
-          <div class="status-description" id="statusText">
-            0 of 3 confirmations completed.
-          </div>
-        </div>
-
-        <button
-          type="button"
-          class="btn-close"
-          id="closeTabBtn"
-        >
-          Close Tab
-        </button>
-
+        <span id="statusText">
+          0 of 3 confirmations completed.
+        </span>
       </div>
     </section>
 
@@ -839,16 +783,113 @@
       const statusBanner =
         document.getElementById("statusBanner");
 
-      const statusTitle =
-        document.getElementById("statusTitle");
-
       const statusText =
         document.getElementById("statusText");
 
-      const closeTabBtn =
-        document.getElementById("closeTabBtn");
+      const CONSENT_COOKIE =
+        "espdroidflash_privacy_consent_v1";
+
+      // Requested lifetime: 1,000,000 days.
+      // Modern browsers may cap persistent cookies to approximately
+      // 400 days. The browser controls the actual maximum lifetime.
+      const COOKIE_MAX_AGE =
+        1000000 * 24 * 60 * 60;
 
       let consentCompleted = false;
+
+      function saveConsentCookie() {
+        const acceptedAt = new Date().toISOString();
+
+        const cookieValue = encodeURIComponent(
+          JSON.stringify({
+            status: "accepted",
+            policy: "privacy-policy-2026-12",
+            accepted_at: acceptedAt
+          })
+        );
+
+        let cookie =
+          CONSENT_COOKIE + "=" + cookieValue +
+          "; Max-Age=" + COOKIE_MAX_AGE +
+          "; Path=/" +
+          "; SameSite=Lax";
+
+        // Secure cookies are used when the page is served over HTTPS.
+        if (window.location.protocol === "https:") {
+          cookie += "; Secure";
+        }
+
+        document.cookie = cookie;
+
+        // Verify that the browser accepted the cookie.
+        return document.cookie
+          .split("; ")
+          .some(function (item) {
+            return item.startsWith(CONSENT_COOKIE + "=");
+          });
+      }
+
+      function showSuccess() {
+        statusBanner.classList.add("ready");
+
+        statusBanner.innerHTML = `
+          <div class="success-icon">✓</div>
+
+          <span class="success-title">
+            Privacy Policy Accepted
+          </span>
+
+          <span class="success-description">
+            Your acknowledgement has been saved.
+            You can now close this tab.
+          </span>
+
+          <span class="close-hint">
+            This tab will close automatically if your browser
+            allows it. Otherwise, close it manually.
+          </span>
+        `;
+      }
+
+      function showCookieWarning() {
+        statusBanner.classList.remove("ready");
+
+        statusText.textContent =
+          "Your confirmations were completed, but this browser " +
+          "could not save the consent cookie. Please close this " +
+          "tab and contact the app if the issue persists.";
+      }
+
+      function closeCurrentTab() {
+        // Browsers generally allow window.close() only for windows
+        // opened by JavaScript. Android WebView behavior may differ.
+        try {
+          window.close();
+        } catch (error) {
+          // The success message remains visible as a fallback.
+        }
+      }
+
+      function completeConsent() {
+        if (consentCompleted) return;
+
+        consentCompleted = true;
+
+        const cookieSaved = saveConsentCookie();
+
+        if (!cookieSaved) {
+          consentCompleted = false;
+          showCookieWarning();
+          return;
+        }
+
+        showSuccess();
+
+        // Attempt automatic tab closure after displaying confirmation.
+        setTimeout(function () {
+          closeCurrentTab();
+        }, 1800);
+      }
 
       function evaluateConsent() {
         let checkedCount = 0;
@@ -865,24 +906,11 @@
         });
 
         if (checkedCount === checkboxes.length) {
-          if (!consentCompleted) {
-            consentCompleted = true;
-
-            statusBanner.classList.add("ready");
-
-            statusTitle.textContent =
-              "Privacy Policy Accepted ✓";
-
-            statusText.textContent =
-              "All confirmations completed. You may now close this tab.";
-          }
+          completeConsent();
         } else {
           consentCompleted = false;
 
           statusBanner.classList.remove("ready");
-
-          statusTitle.textContent =
-            "Confirmation Required";
 
           statusText.textContent =
             checkedCount + " of " +
@@ -896,28 +924,6 @@
           "change",
           evaluateConsent
         );
-      });
-
-      closeTabBtn.addEventListener("click", function () {
-        if (!consentCompleted) return;
-
-        statusTitle.textContent =
-          "Privacy Policy Accepted ✓";
-
-        statusText.textContent =
-          "You can close this browser tab.";
-
-        // Attempt to close the current tab.
-        // Browsers may block this for tabs not opened by JavaScript.
-        window.close();
-
-        // If the browser blocks closing, leave a clear instruction.
-        setTimeout(function () {
-          if (!document.hidden) {
-            statusText.textContent =
-              "Privacy Policy accepted. You may close this tab manually.";
-          }
-        }, 300);
       });
 
     })();
